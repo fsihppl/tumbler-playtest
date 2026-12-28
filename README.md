@@ -1,10 +1,10 @@
-# Tumbler, playtest 1
+# Tumbler, playtest 2
 
 You defuse bombs by picking the locks on them. This is an early build, so expect rough edges.
 
 ## Start it
 
-1. Open [Releases](../../releases) and download `Tumbler-playtest-1.zip`.
+1. Open [Releases](../../releases/latest) and download `Tumbler-playtest-2.zip`.
 2. Unzip it and run `Tumbler.exe`. Nothing gets installed.
 3. Windows will probably say "Windows protected your PC", because the file isn't signed yet. Click **More info**, then **Run anyway**.
 
@@ -14,7 +14,21 @@ A controller is best and headphones help a lot, because you pick partly by ear.
 
 ## What to play
 
-Start with Tutorial. Then play New Night, which has three bombs, and keep going until you've either won one or had enough. If you still have time, open Test Bench and try the Mantel Clock Model 4 and Model 5. Allow about half an hour.
+Start with Tutorial if you haven't played before. Then play New Night, which now has five bombs, and keep going until you've either won one or had enough.
+
+After that, open Test Bench and try these two. They aren't finished and don't turn up in a night yet:
+
+- The Last Train: you drive a small engine along slots with live edges, to four stations.
+- The Pirate Station: a radio where somebody else is at your dial.
+
+All-nighter is a night without an end. Allow about 40 minutes for everything.
+
+## New since playtest 1
+
+- Holding the right pressure on the spring is more forgiving, on controller and keyboard.
+- New bombs: The Bandit, The High Roller and The Radio, Model 4. The Mantel Clock Models 4 and 5 now turn up in nights.
+- A night has five bombs, and the later ones change from night to night.
+- All-nighter is on the title screen.
 
 ## Controls
 
@@ -28,7 +42,10 @@ The game shows PlayStation button names. On an Xbox pad, L2 is LT, R2 is RT and 
 | Turn a dial | circle the right stick | A and D, or the wheel |
 | Spin a dial fast | R2 | W |
 | Pull the handle | L2 | Shift or Ctrl |
-| Switch locks on The Twins | R1 | X |
+| Go to another reel (The Bandit, The High Roller) | left stick left and right | A and D |
+| Roll a reel | right stick up and down | W and S |
+| Drive the engine (The Last Train) | right stick | move the mouse, or W, A, S and D |
+| Switch locks on a bomb that has two | R1 | X |
 | Pick a card you hold, use it | D-pad left and right, D-pad up | Q and E, F |
 | Cut the wire | squeeze R2 | left button or Enter |
 | Pause | Options | Esc |
@@ -38,17 +55,20 @@ The game shows PlayStation button names. On an Xbox pad, L2 is LT, R2 is RT and 
 
 Short answers are fine, and so is "I didn't notice".
 
-1. Where did you get stuck in the tutorial, and what were you trying to do?
+1. If you played playtest 1: is the pressure on the spring easier to hold now? Too easy?
 2. When a bomb went off, did you know why?
-3. How did you judge the pressure on the spring: by the sound, the gauge or the rumble?
-4. Which bomb gave you too much time, and which too little?
-5. Did you want to play another night after your last one? Why, or why not?
-6. What looked or sounded wrong?
+3. On The Last Train, did you understand what to do without help? What did you think the edges would do?
+4. Which bomb was your favourite, and which would you skip?
+5. Which bomb gave you too much time, and which too little?
+6. Did you want to play another night after your last one? Why, or why not?
+7. What looked or sounded wrong?
 
 A screen recording is worth more than any answer, if you're happy to make one.
 
 ## Good to know
 
 There is no volume slider and there are no graphics settings yet, so use the Windows volume mixer. The game doesn't connect to the internet. If it crashes, please send the newest file from `%APPDATA%\Godot\app_userdata\Tumbler\logs`. Deleting the whole `Tumbler` folder removes everything the game wrote, including your best results.
+
+Known problems: on one of The Last Train's five maps, the red tank covers part of the GASWORKS sign. The Pirate Station still has The Radio, Model 4's case and name plate.
 
 Please keep this build to yourself.
